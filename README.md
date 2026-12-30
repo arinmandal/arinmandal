@@ -22,12 +22,13 @@
 
 ### 🌌 Shipped to Production
 
-#### **Eclipse Wave — VS Code Theme**
+#### **Eclipse Wave — Multi-Editor Theme**
 
-A minimal, modern, highly focused dark theme live on the extensions marketplace.
+A minimal, modern, eye-comfort theme suite (Dark, Light, Storm & OLED Midnight) live for Cursor, Windsurf, VSCodium, and VS Code.
 
 <p align="left">
-  👉 <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave" style="text-decoration: none; font-weight: bold;">Install From VS Code Marketplace</a>
+  📦 <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave" style="text-decoration: none; font-weight: bold;">Install From VS Code Marketplace</a> <br />
+  🌐 <a href="https://open-vsx.org/extension/ArinMandal/eclipse-wave" style="text-decoration: none; font-weight: bold;">Install From Open VSX</a>
 </p>
 
 ---
